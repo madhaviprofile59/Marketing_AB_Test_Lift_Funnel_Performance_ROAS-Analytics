@@ -1,0 +1,13 @@
+[
+    {
+        "run_id":"b235934d-a213-4d8b-905f-4e09d1e780d9",
+        "source_filename":"marketing_ab_testing.csv",
+        "start_time":"2026-11-24T14:45:03.825",
+        "end_time":"2026-11-24T14:45:04.170",
+        "status":"succeeded",
+        "row_count":50000,
+        "column_count":14,
+        "invalid_conversion_count":150,
+        "output_count":50000
+    }
+]
