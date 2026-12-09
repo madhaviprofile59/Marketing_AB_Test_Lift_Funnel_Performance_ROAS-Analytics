@@ -258,13 +258,11 @@ The first dashboard page presents:
 - Statistical validation results
 - Key business takeaway
 
-### Dashboard Screenshot
+### Power BI Dashboard — Experiment Summary
 
-Add your dashboard screenshot to the repository in an `images` folder.
+The screenshot below presents the completed Experiment Summary dashboard, highlighting Control vs Treatment performance, conversion lift, participant allocation, statistical validation and key business insights.
 
-```markdown
-![Experiment Summary Dashboard](images/experiment_summary.png)
-```
+![Marketing A/B Testing - Experiment Summary Dashboard](images/experiment_summary.png)
 
 ### Remaining Dashboard Pages
 
