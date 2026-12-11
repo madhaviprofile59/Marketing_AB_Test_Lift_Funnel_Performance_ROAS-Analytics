@@ -262,7 +262,7 @@ The first dashboard page presents:
 
 The screenshot below presents the completed Experiment Summary dashboard, highlighting Control vs Treatment performance, conversion lift, participant allocation, statistical validation and key business insights.
 
-![Marketing A/B Testing - Experiment Summary Dashboard](images/Screenshot%202026-12-09%20185904.png)
+![Marketing A/B Testing - Experiment Summary Dashboard](images/experiment_summary.png)
 
 ### Remaining Dashboard Pages
 
